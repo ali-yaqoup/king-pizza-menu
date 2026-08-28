@@ -1,10 +1,10 @@
 /* غيّر الاسم، الأسعار، والصور من هون — الصفحة بتتحدث لحاله */
 function pizzaSizes(s, m, l, xl) {
   return [
-    { id: "s", label: "صغير", price: s },
-    { id: "m", label: "متوسط", price: m },
-    { id: "l", label: "كبير", price: l },
-    { id: "xl", label: "اكس لارج", price: xl },
+    { id: "s", label: "Small", price: s },
+    { id: "m", label: "Medium", price: m },
+    { id: "l", label: "Large", price: l },
+    { id: "xl", label: "XL", price: xl },
   ];
 }
 
@@ -18,17 +18,20 @@ const RESTAURANT = {
   ],
   facebook: "https://www.facebook.com/profile.php?id=61592148176597",
   address: "",
-  hours: "يومياً من ٥ العصر حتى ١ بالليل",
+  hours: "يومياً من ٤ العصر حتى ٢ بالليل",
   currency: "₪",
   delivery: true,
   deliveryNote: "التوصيل متوفر",
 };
 
+const DESIGNER_WHATSAPP = "972594348757";
+const DESIGNER_WHATSAPP_MESSAGE = "";
+
 const CATEGORIES = [
   {
     id: "pizza",
     name: "البيتزا",
-    note: "صغير · متوسط · كبير · اكس لارج",
+    note: "Small · Medium · Large · XL",
   },
   {
     id: "sandwiches",

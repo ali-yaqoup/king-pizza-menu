@@ -479,6 +479,26 @@ body {
   color: var(--cheese);
 }
 
+.foot__credit {
+  margin: 1.15rem 0 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+}
+
+.foot__credit-link {
+  color: rgba(255, 246, 232, 0.58);
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.foot__credit-link:hover,
+.foot__credit-link:focus-visible {
+  color: var(--cheese);
+  border-bottom-color: currentColor;
+}
+
 @media (min-width: 720px) {
   .hero {
     padding: 3.2rem 2rem 2.4rem;

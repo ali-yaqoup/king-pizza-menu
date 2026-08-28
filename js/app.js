@@ -54,6 +54,17 @@
   document.getElementById("hero-contact").innerHTML = contactHtml;
   document.getElementById("foot-contact").innerHTML = contactHtml;
 
+  const whatsappDigits = String(DESIGNER_WHATSAPP).replace(/\D/g, "");
+  let whatsappHref = "https://wa.me/" + whatsappDigits;
+  if (DESIGNER_WHATSAPP_MESSAGE) {
+    whatsappHref +=
+      "?text=" + encodeURIComponent(DESIGNER_WHATSAPP_MESSAGE);
+  }
+  document.getElementById("foot-credit").innerHTML =
+    '<a class="foot__credit-link" href="' +
+    escapeHtml(whatsappHref) +
+    '" target="_blank" rel="noopener">Digital Menu by Ali Yaqoub</a>';
+
   const catsEl = document.getElementById("cats");
   catsEl.innerHTML = CATEGORIES.map(function (cat, i) {
     return (
@@ -114,7 +125,7 @@
           sizeRow =
             '<div class="item__sizes item__sizes--' +
             cols +
-            '" aria-label="الأحجام">' +
+            '" dir="ltr" aria-label="Sizes">' +
             cells +
             "</div>";
         }
