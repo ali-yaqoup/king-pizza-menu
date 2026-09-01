@@ -84,6 +84,15 @@ const ITEMS = [
   },
   {
     category: "pizza",
+    name: "بيتزا نقانق",
+    nameEn: "Sausage",
+    desc: "صلصة، موزاريلا، شرائح نقانق",
+    featured: true,
+    sizes: pizzaSizes(15, 25, 35, 50),
+    image: "images/pizza-sausage.jpg?v=hotdog",
+  },
+  {
+    category: "pizza",
     name: "بيتزا باربيكيو",
     nameEn: "BBQ",
     desc: "صوص باربيكيو، دجاج، موزاريلا",
@@ -211,5 +220,14 @@ const ITEMS = [
     nameEn: "Mozzarella Sticks",
     featured: true,
     image: "images/mozzarella-sticks.jpg",
+  },
+  {
+    category: "sides",
+    name: "اجنحة",
+    nameEn: "Wings",
+    desc: "10 أجنحة",
+    featured: true,
+    price: 20,
+    image: "images/wings.jpg?v=crispy",
   },
 ];
