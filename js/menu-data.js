@@ -4,7 +4,7 @@ function pizzaSizes(s, m, l, xl) {
     { id: "s", label: "Small", price: s },
     { id: "m", label: "Medium", price: m },
     { id: "l", label: "Large", price: l },
-    { id: "xl", label: "XL", price: xl },
+    { id: "xl", label: "Extra Large", price: xl },
   ];
 }
 
@@ -31,7 +31,7 @@ const CATEGORIES = [
   {
     id: "pizza",
     name: "البيتزا",
-    note: "Small · Medium · Large · XL",
+    note: "Small · Medium · Large · Extra Large",
   },
   {
     id: "sandwiches",
@@ -64,6 +64,16 @@ const ITEMS = [
   },
   {
     category: "pizza",
+    name: "بيتزا ايطالي",
+    nameEn: "Italian",
+    desc: "موزاريلا وشرائح بندورة",
+    veg: true,
+    featured: true,
+    sizes: pizzaSizes(15, 25, 35, 50),
+    image: "images/pizza-italian.jpg",
+  },
+  {
+    category: "pizza",
     name: "بيتزا ببروني",
     nameEn: "Pepperoni",
     desc: "صلصة، موزاريلا، شرائح ببروني",
@@ -76,7 +86,7 @@ const ITEMS = [
     category: "pizza",
     name: "بيتزا باربيكيو",
     nameEn: "BBQ",
-    desc: "صوص باربيكيو، دجاج، موزاريلا، بدون بصل",
+    desc: "صوص باربيكيو، دجاج، موزاريلا",
     featured: true,
     sizes: pizzaSizes(20, 30, 40, 55),
     image: "images/pizza-bbq.jpg",
@@ -108,16 +118,15 @@ const ITEMS = [
     chef: true,
     featured: true,
     sizes: pizzaSizes(20, 30, 40, 55),
-    image: "images/pizza-four-seasons.jpg",
+    image: "images/pizza-four-seasons.jpg?v=box",
   },
 
   {
     category: "sandwiches",
     name: "كرسبي ساندويش",
     nameEn: "Crispy Sandwich",
-    desc: "ساندويش بدون مشروب",
     featured: true,
-    price: 18,
+    price: 15,
     image: "images/crispy-sandwich.jpg?v=fly",
   },
   {
@@ -132,19 +141,19 @@ const ITEMS = [
   },
   {
     category: "sandwiches",
-    name: "برجر دبل وجبة",
-    nameEn: "Double Burger Meal",
-    desc: "وجبة بدون مشروب",
+    name: "برجر طازج + بطاطا",
+    nameEn: "Fresh Burger + Fries",
     featured: true,
     price: 25,
+    image: "images/burger-fries.jpg",
   },
   {
     category: "sandwiches",
     name: "برجر عادي وجبة",
     nameEn: "Classic Burger Meal",
-    desc: "وجبة بدون مشروب",
     featured: true,
     price: 20,
+    image: "images/burger-regular.jpg?v=fries",
   },
   {
     category: "sandwiches",
@@ -160,7 +169,7 @@ const ITEMS = [
     nameEn: "Hot Dog",
     featured: true,
     price: 8,
-    image: "images/hotdog.jpg",
+    image: "images/hotdog.jpg?v=veg",
   },
 
   {
@@ -188,5 +197,19 @@ const ITEMS = [
     featured: true,
     price: 5,
     image: "images/fries-small.jpg",
+  },
+  {
+    category: "sides",
+    name: "حلقات بصل",
+    nameEn: "Onion Rings",
+    featured: true,
+    image: "images/onion-rings.jpg",
+  },
+  {
+    category: "sides",
+    name: "أصابع موزاريلا",
+    nameEn: "Mozzarella Sticks",
+    featured: true,
+    image: "images/mozzarella-sticks.jpg",
   },
 ];

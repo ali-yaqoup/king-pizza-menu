@@ -441,8 +441,9 @@ body {
   margin-bottom: 0.12rem;
   color: var(--ink-soft);
   font-style: normal;
-  font-size: 0.7rem;
+  font-size: 0.62rem;
   font-weight: 500;
+  line-height: 1.2;
 }
 
 .foot {
